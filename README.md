@@ -30,17 +30,34 @@ The Scrum roles are:
 - **Product Owner:** Defines and prioritizes requirements.
 - **Scrum Master:** Supports the Scrum process and removes impediments.
 - **Developers:** Design, implement, and test the application.
+  
 
-## 4. Definition of Done
+## Definition of Done (DoD)
 
 A User Story is considered Done when:
 
-- The functionality has been implemented.
-- It meets the requirements of the User Story.
-- The functionality has been tested.
-- No critical errors remain.
-- The code has been integrated into the shared project.
+- The required functionality has been implemented.
+- All agreed Acceptance Criteria are fulfilled.
+- The functionality has been tested successfully.
+- No known critical errors or bugs remain.
+- The code follows the team's agreed coding conventions.
+- The implementation is integrated into the shared GitHub repository.
+- The functionality has been checked and works as expected.
+  
+## Sprint 1
 
+### Sprint Goal
+Implement the basic book borrowing and returning functionality.
+
+### Selected User Stories
+1. Borrow a Book
+2. Return a Book
+
+### Sprint Duration
+2 weeks
+
+### Status
+Planning
 ## 5. Collaboration
 
 The team uses GitHub for:
