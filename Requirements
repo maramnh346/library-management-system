@@ -1,0 +1,313 @@
+# Library Management System
+## Requirements Specification
+
+**Project:** Library Management System  
+**Methodology:** Scrum  
+**Version:** 1.0  
+**Status:** Initial Draft
+
+---
+
+# 1. Project Overview
+
+## 1.1 Purpose
+
+The purpose of the Library Management System is to develop an application that helps manage books in a library.
+
+The application should allow users to register books, borrow books, return books and rate books.
+
+It should also track borrowing statistics and average book ratings.
+
+## 1.2 Project Goals
+
+The main goals of the system are:
+
+- Manage books and their copies.
+- Allow users to borrow available books.
+- Allow users to return borrowed books.
+- Allow users to rate books.
+- Display information about available books.
+- Track borrowing statistics.
+- Make library management easier and more efficient.
+
+## 1.3 Project Scope
+
+The system will provide the following functionality:
+
+1. Register a Book.
+2. View Available Books.
+3. Borrow a Book.
+4. Return a Book.
+5. Rate a Book.
+6. View Borrowing Statistics.
+7. Add Book Copies.
+8. Remove Books or Book Copies.
+
+---
+
+# 2. Book Information
+
+When a new book is registered, the system should store the following information:
+
+| Attribute | Description |
+|---|---|
+| Title | Title of the book |
+| Author | Author's name |
+| Publication Year | Year the book was published |
+| Edition | Edition of the book |
+| Publisher | Name of the publisher |
+| Number of Copies | Total number of copies owned by the library |
+
+The system should also keep track of the number of available and borrowed copies.
+
+---
+
+# 3. User Stories and Functional Requirements
+
+Functional requirements describe what the system must do.
+
+## US-01: Register a Book
+
+**User Story:**
+
+As a library administrator, I want to register new books so that they can be managed by the library.
+
+### Functional Requirements
+
+- FR-01.1: The system shall allow a new book to be registered.
+- FR-01.2: The system shall store the book's title.
+- FR-01.3: The system shall store the author's name.
+- FR-01.4: The system shall store the publication year.
+- FR-01.5: The system shall store the edition.
+- FR-01.6: The system shall store the publisher.
+- FR-01.7: The system shall store the number of copies.
+- FR-01.8: The system shall make the registered book available in the library system.
+
+---
+
+## US-02: View Available Books
+
+**User Story:**
+
+As a library user, I want to view available books so that I can find books that I can borrow.
+
+### Functional Requirements
+
+- FR-02.1: The system shall display the books registered in the library.
+- FR-02.2: The system shall display the title and author of each book.
+- FR-02.3: The system shall display the number of available copies.
+- FR-02.4: The system shall distinguish between available and unavailable books.
+
+---
+
+## US-03: Borrow a Book
+
+**User Story:**
+
+As a library user, I want to borrow an available book so that I can use it.
+
+### Functional Requirements
+
+- FR-03.1: The system shall allow a user to select a book for borrowing.
+- FR-03.2: The system shall check whether at least one copy is available.
+- FR-03.3: The system shall record the borrowing.
+- FR-03.4: The system shall decrease the number of available copies by one after a successful borrowing.
+- FR-03.5: The system shall prevent borrowing if no copies are available.
+- FR-03.6: The system shall store the relevant borrowing information.
+
+### Acceptance Criteria
+
+- A user can select a book.
+- The system checks whether a copy is available.
+- A borrowing is recorded successfully if a copy is available.
+- The available quantity decreases by one after borrowing.
+- The system does not allow borrowing if no copies are available.
+
+---
+
+## US-04: Return a Book
+
+**User Story:**
+
+As a library user, I want to return a borrowed book so that it becomes available to other users.
+
+### Functional Requirements
+
+- FR-04.1: The system shall allow a user to return a borrowed book.
+- FR-04.2: The system shall check whether the book has an active borrowing record.
+- FR-04.3: The system shall record the return.
+- FR-04.4: The system shall increase the number of available copies by one after a successful return.
+- FR-04.5: The system shall prevent returning a book that has not been borrowed.
+
+### Acceptance Criteria
+
+- The system identifies the borrowed book.
+- The system checks whether an active borrowing exists.
+- A return is recorded successfully.
+- The available quantity increases by one after returning.
+- The system does not allow returning a book that has not been borrowed.
+
+---
+
+## US-05: Rate a Book
+
+**User Story:**
+
+As a library user, I want to rate a book so that other users can see its rating.
+
+### Functional Requirements
+
+- FR-05.1: The system shall allow a book to be rated.
+- FR-05.2: The system shall accept ratings between 0 and 5 stars.
+- FR-05.3: The system shall store submitted ratings.
+- FR-05.4: The system shall calculate the average rating of a book.
+- FR-05.5: The system shall display the average rating.
+
+---
+
+## US-06: View Borrowing Statistics
+
+**User Story:**
+
+As a library administrator, I want to view borrowing statistics so that I can understand how frequently books are borrowed.
+
+### Functional Requirements
+
+- FR-06.1: The system shall track how often each book is borrowed.
+- FR-06.2: The system shall calculate the total number of borrowings for each book.
+- FR-06.3: The system shall calculate the average rating of each book.
+- FR-06.4: The system shall display the borrowing statistics.
+
+---
+
+# 4. Additional Functional Requirements
+
+The project description also includes the following capabilities.
+
+## US-07: Add Book Copies
+
+**User Story:**
+
+As a library administrator, I want to add copies of an existing book so that more copies become available to users.
+
+### Functional Requirements
+
+- FR-07.1: The system shall allow one or more copies of an existing book to be added.
+- FR-07.2: The system shall update the total number of copies.
+- FR-07.3: The system shall update the number of available copies accordingly.
+
+## US-08: Remove Books or Copies
+
+**User Story:**
+
+As a library administrator, I want to remove a book or some of its copies so that the library inventory remains accurate.
+
+### Functional Requirements
+
+- FR-08.1: The system shall allow a book to be removed.
+- FR-08.2: The system shall allow one or more copies of a book to be removed.
+- FR-08.3: The system shall update the total number of copies accordingly.
+- FR-08.4: The system shall prevent the removal of copies in a way that creates inconsistent inventory data.
+
+---
+
+# 5. Non-Functional Requirements
+
+Non-functional requirements describe the quality and characteristics of the software.
+
+The following are proposed requirements for our project and should be discussed and agreed upon by the team.
+
+### NFR-01: Usability
+The application should have a simple and understandable interface so that users can use the library system easily.
+
+### NFR-02: Performance
+The application should respond to normal user actions within a reasonable time.
+
+### NFR-03: Reliability
+The system should maintain correct book availability and borrowing information.
+
+### NFR-04: Data Integrity
+The system should prevent inconsistent data, such as having more available copies than total copies.
+
+### NFR-05: Security
+The system should prevent unauthorized users from modifying library information.
+
+### NFR-06: Maintainability
+The code should be structured and understandable so that developers can maintain and extend the application.
+
+### NFR-07: Compatibility
+The application should work in the environment and on the platforms agreed upon by the development team.
+
+---
+
+# 6. Technical Constraints and Decisions
+
+- The application can be implemented as a Graphical User Interface (GUI) or an API.
+- The development team can choose the technology stack.
+- The project will use GitHub for version control and collaboration.
+- The implementation should follow the team's agreed Definition of Done.
+
+---
+
+# 7. Sprint Planning
+
+## Sprint 1
+
+**Sprint Goal:**
+
+Implement the basic book borrowing and returning functionality.
+
+### Selected User Stories
+
+1. US-03: Borrow a Book.
+2. US-04: Return a Book.
+
+### Sprint Duration
+
+2 weeks.
+
+### Sprint Status
+
+Planning.
+
+### Sprint 1 Priorities
+
+- Implement book borrowing.
+- Check book availability before borrowing.
+- Record borrowing information.
+- Update the number of available copies.
+- Implement book returning.
+- Record return information.
+- Update the number of available copies after returning.
+- Test both functionalities.
+
+---
+
+# 8. Open Questions and Decisions
+
+The following questions need to be discussed and answered by the team before or during implementation.
+
+| ID | Question | Status |
+|---|---|---|
+| Q-01 | Do users need accounts to borrow books? | Open |
+| Q-02 | Should the system record who borrowed each book? | Open |
+| Q-03 | Can a user borrow multiple books? | Open |
+| Q-04 | Should individual copies be tracked separately or only by quantity? | Open |
+| Q-05 | Can users rate books only after borrowing or returning them? | Open |
+| Q-06 | Should the system have an administrator role? | Open |
+| Q-07 | Should the system store borrowing and return dates? | Open |
+| Q-08 | Can a book be removed while copies are currently borrowed? | Open |
+
+Decisions will be documented here as the project develops.
+
+---
+
+# 9. Requirements Management
+
+The requirements will be reviewed and refined throughout the project using Scrum.
+
+- The Product Owner is responsible for clarifying requirements and prioritizing the Product Backlog.
+- Developers discuss technical implementation and identify dependencies.
+- The Scrum Master supports the Scrum process.
+- Changes and new requirements will be documented in GitHub.
+- Acceptance Criteria will be agreed upon before implementing each User Story.
