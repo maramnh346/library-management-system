@@ -21,8 +21,6 @@ A university Scrum project for managing library books, borrowings, returns, rati
 4. Return a Book
 5. Rate a Book
 6. View Borrowing Statistics
-7. Add Book Copies
-8. Remove Books or Copies
 
 ## Scrum roles
 | Role | Responsibility | Team member |
