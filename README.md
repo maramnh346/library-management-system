@@ -51,12 +51,12 @@ See [Sprint_1_Plan]https://github.com/maramnh346/library-management-system/blob/
 
 ## Documentation
 - [Requirements] https://github.com/maramnh346/library-management-system/blob/main/Requirements
-- [Sprint_1_Plan] https://github.com/maramnh346/library-management-system/blob/main/Sprint-1
-- [Sprint 1 Retro]https://github.com/maramnh346/library-management-system/blob/main/Sprint-1-Retro
-- [Use Case Diagram]https://github.com/maramnh346/library-management-system/blob/main/use-case-diagram.mmd
-- [Class Diagram]https://github.com/maramnh346/library-management-system/blob/main/class-diagram.mmd
-- [Borrow Book Sequence]https://github.com/maramnh346/library-management-system/blob/main/borrow-book-sequence.mmd
-- [Return Book Sequence]https://github.com/maramnh346/library-management-system/blob/main/return-book-sequence.mmd
+- [Sprint_1_Plan] https://github.com/maramnh346/library-management-system/blob/main/docs/sprints/sprint-1.md
+- [Sprint 1 Retro]https://github.com/maramnh346/library-management-system/blob/main/docs/sprints/sprint-1-retrospective.md
+- [Use Case Diagram]https://github.com/maramnh346/library-management-system/blob/main/docs/diagrams/use-case-diagram.md
+- [Class Diagram]https://github.com/maramnh346/library-management-system/blob/main/docs/diagrams/class-diagram.md
+- [Borrow Book Sequence]https://github.com/maramnh346/library-management-system/blob/main/docs/diagrams/borrow-book-sequence.md
+- [Return Book Sequence]https://github.com/maramnh346/library-management-system/blob/main/docs/diagrams/return-book-sequence.md
 
 ## Project board
 Add the URL of your GitHub Project board here.
