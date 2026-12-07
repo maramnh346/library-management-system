@@ -1,0 +1,52 @@
+# Sprint 1 — Plan
+
+**Status:** Planning — update when the Sprint starts.  
+**Duration:** Two weeks according to the course example; add actual dates.
+
+## Sprint Goal
+Implement the basic book borrowing and returning functionality.
+
+## Selected stories
+
+### US-03 — Borrow a Book
+As a library user, I want to borrow an available book so that I can use it.
+
+Draft acceptance criteria (confirm with the team):
+- Check availability before borrowing.
+- Record a successful borrowing.
+- Decrease available quantity by one.
+- Reject borrowing when no copy is available.
+- Do not change quantity after a rejected borrowing.
+
+### US-04 — Return a Book
+As a library user, I want to return a borrowed book so that it becomes available to others.
+
+Draft acceptance criteria (confirm with the team):
+- Check for an active borrowing.
+- Record a successful return.
+- Increase available quantity by one.
+- Reject return if no active borrowing exists.
+- Do not change quantity after a rejected return.
+
+## Dependencies and questions
+- How is the borrower and borrowing identified?
+- Will Sprint 1 use predefined book data?
+- Are individual copies identified, or are quantities tracked?
+- What information is stored for a borrowing?
+
+## Developer task breakdown
+Developers should decide the technical tasks during Sprint Planning. Example areas:
+- Define borrowing data.
+- Implement availability validation.
+- Implement borrow operation.
+- Implement return validation and operation.
+- Update available quantity consistently.
+- Test successful and rejected scenarios.
+- Integrate and demonstrate the increment.
+
+## Sprint outcome
+Complete after the Sprint:
+- What was implemented?
+- Which Acceptance Criteria passed?
+- What remains incomplete?
+- Links to Issues and Pull Requests.
