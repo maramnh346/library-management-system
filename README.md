@@ -27,9 +27,9 @@ A university Scrum project for managing library books, borrowings, returns, rati
 ## Scrum roles
 | Role | Responsibility | Team member |
 |---|---|---|
-| Product Owner | Clarifies requirements and orders the Product Backlog | Add name |
-| Scrum Master | Supports and facilitates the Scrum process | Add name |
-| Developers | Design, implement, test and integrate the product | Add names |
+| Product Owner | Clarifies requirements and orders the Product Backlog | Maram Nheri |
+| Scrum Master | Supports and facilitates the Scrum process | Annamaria Szaszko |
+| Developers | Design, implement, test and integrate the product | Hanieh Karim, Johannes Kesete, Manja Stierle |
 
 ## Definition of Done
 A User Story is Done when:
@@ -40,12 +40,11 @@ A User Story is Done when:
 - The change is integrated into the shared repository.
 - The team can demonstrate that it works.
 
-The whole team must agree on and maintain this Definition of Done.
 
 ## Sprint 1
 **Goal:** Implement basic book borrowing and returning.  
 **Selected stories:** Borrow a Book; Return a Book.  
-**Duration:** Two weeks (confirm actual dates).  
+**Duration:** Two weeks.  
 **Status:** Update to Planning / In Progress / Completed.
 
 See [Sprint 1 plan](docs/sprints/sprint-1.md).
