@@ -59,7 +59,7 @@ See [Sprint_1_Plan]https://github.com/maramnh346/library-management-system/blob/
 - [Return Book Sequence]https://github.com/maramnh346/library-management-system/blob/main/docs/diagrams/return-book-sequence.md
 
 ## Project board
-Add the URL of your GitHub Project board here.
+[Project_board]https://github.com/users/maramnh346/projects/2
 
 ## Setup
 Add installation and run instructions after the team selects the technology stack.
