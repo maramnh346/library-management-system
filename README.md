@@ -50,14 +50,13 @@ A User Story is Done when:
 See https://github.com/maramnh346/library-management-system/blob/main/Sprint-1.
 
 ## Documentation
-- https://github.com/maramnh346/library-management-system/blob/main/Requirements
-- https://github.com/maramnh346/library-management-system/blob/main/Sprint-1
-- [Sprint 1 Review](docs/sprints/sprint-1-review.md)
-- [Sprint 1 Retrospective](docs/sprints/sprint-1-retrospective.md)
-- [Use Case Diagram](docs/diagrams/use-case-diagram.mmd)
-- [Class Diagram](docs/diagrams/class-diagram.mmd)
-- [Borrow Book Sequence](docs/diagrams/borrow-book-sequence.mmd)
-- [Return Book Sequence](docs/diagrams/return-book-sequence.mmd)
+- [Requirements] https://github.com/maramnh346/library-management-system/blob/main/Requirements
+- [Sprint_1_Plan] https://github.com/maramnh346/library-management-system/blob/main/Sprint-1
+- [Sprint 1 Retro]https://github.com/maramnh346/library-management-system/blob/main/Sprint-1-Retro
+- [Use Case Diagram]https://github.com/maramnh346/library-management-system/blob/main/use-case-diagram.mmd
+- [Class Diagram]https://github.com/maramnh346/library-management-system/blob/main/class-diagram.mmd
+- [Borrow Book Sequence]https://github.com/maramnh346/library-management-system/blob/main/borrow-book-sequence.mmd
+- [Return Book Sequence]https://github.com/maramnh346/library-management-system/blob/main/return-book-sequence.mmd
 
 ## Project board
 Add the URL of your GitHub Project board here.
