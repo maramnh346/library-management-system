@@ -48,7 +48,7 @@ A User Story is Done when:
 See [Sprint 1 plan](docs/sprints/sprint-1.md).
 
 ## Documentation
-- [Requirements Specification](Requirements.md)
+- https://github.com/maramnh346/library-management-system/blob/main/Requirements
 - [Sprint 1 Plan](docs/sprints/sprint-1.md)
 - [Sprint 1 Review](docs/sprints/sprint-1-review.md)
 - [Sprint 1 Retrospective](docs/sprints/sprint-1-retrospective.md)
