@@ -6,10 +6,10 @@ Implement the basic book borrowing and returning functionality.
 
 ## 2. Sprint Duration
 
-Two weeks (according to the course example).
+Two weeks.
 
-Start date: To be decided  
-End date: To be decided
+Start date: 26.11.2026  
+End date: 09.12.2026
 
 ## 3. Selected User Stories
 
