@@ -1,6 +1,6 @@
 # Sprint 1 – Retrospective
 
-**Date:** 09/12/2026 
+**Date:** 09.12.2026 
 **Participants:** Maram Nheri, Hanieh Karim, Johannes Kesete, Manja Stierle, Annamaria Szaszko
 
 ## 1. What Went Well?
