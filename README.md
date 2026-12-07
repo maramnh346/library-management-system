@@ -49,7 +49,7 @@ See [Sprint 1 plan](docs/sprints/sprint-1.md).
 
 ## Documentation
 - https://github.com/maramnh346/library-management-system/blob/main/Requirements
-- [Sprint 1 Plan](docs/sprints/sprint-1.md)
+- https://github.com/maramnh346/library-management-system/blob/main/Sprint-1
 - [Sprint 1 Review](docs/sprints/sprint-1-review.md)
 - [Sprint 1 Retrospective](docs/sprints/sprint-1-retrospective.md)
 - [Use Case Diagram](docs/diagrams/use-case-diagram.mmd)
