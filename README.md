@@ -47,7 +47,7 @@ A User Story is Done when:
 **Duration:** Two weeks.  
 **Status:** Update to Planning / In Progress / Completed.
 
-See [Sprint_1_Plan]https://github.com/maramnh346/library-management-system/blob/main/Sprint-1.
+See [Sprint_1_Plan]https://github.com/maramnh346/library-management-system/blob/main/docs/sprints/sprint-1.md
 
 ## Documentation
 - [Requirements] https://github.com/maramnh346/library-management-system/blob/main/Requirements
