@@ -21,6 +21,7 @@ class BorrowingRecord:
     # Struktur zum Festhalten eines einzelnen Ausleihvorgangs.
     book_id: str
     borrower: str = "guest"
+    returned: bool = False
 
 
 @dataclass
@@ -57,6 +58,28 @@ class Library:
 
         print(f"'{book.book_title}' ausgeliehen. Verbleibend: {book.available_copies}")
         return record
+        # Issue #5: Return a book
+    def return_book(self, book_id: str, borrower: str = "guest") -> BorrowingRecord | None:
+        book = self.find_book(book_id)
+
+        if book is None:
+            print("Book not found.")
+            return None
+
+        for record in reversed(self.borrowings):
+            if (
+                record.book_id == book_id
+                and record.borrower == borrower
+                and not record.returned
+            ):
+                record.returned = True
+                book.available_copies += 1
+
+                print(f"'{book.book_title}' returned successfully.")
+                return record
+
+        print("No active borrowing found.")
+        return None
 
 
 if __name__ == "__main__":
