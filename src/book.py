@@ -95,3 +95,7 @@ if __name__ == "__main__":
     library.borrow_book("B-2", borrower="Johannes")  # klappt: 1 -> 0, Record angelegt
     library.borrow_book("B-2", borrower="Johannes")  # blockiert: 0 Exemplare
     library.borrow_book("B-4", borrower="Johannes")  # blockiert: startet mit 0 Exemplaren
+    
+    library.return_book("B-2", borrower="Johannes")  # klappt: 0 -> 1, returned = True
+    library.return_book("B-2", borrower="Johannes")  # blockiert: keine aktive Ausleihe mehr
+    library.return_book("B-99", borrower="Johannes") # blockiert: Buch existiert nicht
