@@ -35,14 +35,8 @@ As a library user, I want to return a borrowed book so that it becomes available
 - Available copies increase by one after successful return.
 - Returning a book without an active borrowing is rejected.
 
-## 4. Dependencies and Open Questions
 
-- How will the system identify users?
-- What information should a borrowing record contain?
-- Will predefined book data be used during Sprint 1?
-- Will the system track individual copies or only quantities?
-
-## 5. Development Tasks
+## 4. Development Tasks
 
 The developers will break down the User Stories into smaller technical tasks during Sprint Planning.
 
@@ -53,6 +47,6 @@ Possible tasks include:
 - Implement returning functionality.
 - Test borrowing and returning.
 
-## 6. Sprint Status
+## 5. Sprint Status
 
-Planning – Update when development starts.
+Completed – Borrow and Return functionality implemented and initial acceptance tests passed.
