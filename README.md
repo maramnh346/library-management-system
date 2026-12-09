@@ -53,6 +53,7 @@ See [Sprint_1_Plan]https://github.com/maramnh346/library-management-system/blob/
 - [Requirements] https://github.com/maramnh346/library-management-system/blob/main/Requirements
 - [Sprint_1_Plan] https://github.com/maramnh346/library-management-system/blob/main/docs/sprints/sprint-1.md
 - [Sprint 1 Retro]https://github.com/maramnh346/library-management-system/blob/main/docs/sprints/sprint-1-retrospective.md
+- [Sprint_1_Review]https://github.com/maramnh346/library-management-system/blob/main/docs/sprints/sprint-1-review.md
 - [Use Case Diagram]https://github.com/maramnh346/library-management-system/blob/main/docs/diagrams/use-case-diagram.md
 - [Class Diagram]https://github.com/maramnh346/library-management-system/blob/main/docs/diagrams/class-diagram.md
 - [Borrow Book Sequence]https://github.com/maramnh346/library-management-system/blob/main/docs/diagrams/borrow-book-sequence.md
