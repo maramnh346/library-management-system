@@ -4,7 +4,7 @@ A university Scrum project for managing library books, borrowings, returns, rati
 
 **Status:** In development  
 **Methodology:** Scrum  
-**Technology:** To be selected by the development team.
+**Technology:** Python
 
 ## Project goals
 - Register books and manage copies.
