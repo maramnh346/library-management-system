@@ -85,6 +85,4 @@ python -m pytest
 - Every User Story gets automated tests in `tests/` that cover all its Acceptance Criteria.
 - All tests must pass before a change is merged into `main`.
 
-## Collaboration
-Use GitHub Issues for User Stories and tasks, the Project board to track progress, and Pull Requests for code review if agreed by the team.
 
