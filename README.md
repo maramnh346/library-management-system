@@ -63,7 +63,27 @@ See [Sprint_1_Plan]https://github.com/maramnh346/library-management-system/blob/
 [Project_board]https://github.com/users/maramnh346/projects/2
 
 ## Setup
-Add installation and run instructions after the team selects the technology stack.
+**Requirements:** Python 3.10 or newer.
+
+```bash
+# Install the test tool
+pip install -r requirements-dev.txt
+
+# Run the demo
+python src/book.py
+
+# Run the automated tests
+python -m pytest
+```
+
+## Coding conventions
+*Proposal – to be confirmed by the team.*
+- Code follows [PEP 8](https://peps.python.org/pep-0008/) (4 spaces, `snake_case` for functions and variables, `PascalCase` for classes).
+- Code, comments and user messages are written in **English**.
+- Use type hints for function parameters and return values.
+- Mark which Acceptance Criterion a piece of code fulfils with a comment, e.g. `# [AC 3: ...]`.
+- Every User Story gets automated tests in `tests/` that cover all its Acceptance Criteria.
+- All tests must pass before a change is merged into `main`.
 
 ## Collaboration
 Use GitHub Issues for User Stories and tasks, the Project board to track progress, and Pull Requests for code review if agreed by the team.
